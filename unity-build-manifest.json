@@ -1,0 +1,30 @@
+{
+  "note": "Custom template + Decompression Fallback (gzip .unityweb), kept compressed",
+  "files": [
+    {
+      "path": "Build/3cc6cfb08cc16495c6eb08bd2f417ecc.wasm.unityweb",
+      "bytes": 7459059,
+      "sha256": "6d33cbfec8855881123dd04eeedda2470ceefd96112c6fdde6cd59efc48eb8ee"
+    },
+    {
+      "path": "Build/7e6e0e0ce6f22b0e729d7a66ad006807.framework.js.unityweb",
+      "bytes": 83048,
+      "sha256": "c85d662edfba06f4f4062ddbf75ac62fff27e313b66061cb7ca392421b23dc53"
+    },
+    {
+      "path": "Build/824831fce4a36e13e531b3933682552d.data.unityweb",
+      "bytes": 100489678,
+      "sha256": "672a55aab420f8a7f72f515213a6cac8eebb5ca8fb7df2a4663b9c269f81a312"
+    },
+    {
+      "path": "Build/b23dd96997961653e2825455633aac82.loader.js",
+      "bytes": 44292,
+      "sha256": "d7a3ee7acf704a81c53418d29e8d58d9b34f9674e01c1bdb44bcbdf6406d7bfa"
+    },
+    {
+      "path": "StreamingAssets/Prologue/Prologue.mp4",
+      "bytes": 28074617,
+      "sha256": "6ac45342e046358c2f9b2bbc0d1f4593dccff2c8a459fd7b29362eb1565e283a"
+    }
+  ]
+}

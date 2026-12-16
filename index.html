@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <!-- viewport-fit=cover: 노치 영역까지 캔버스를 채우고, 게임 내 SafeArea로 UI를 안쪽에 배치 -->
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Project A</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #2b2b2b; }
+    body { position: fixed; inset: 0; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+    #unity-canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; background: #2b2b2b; outline: none; }
+    #loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #ddd; font-family: sans-serif; font-size: 16px; gap: 12px; }
+    #bar { width: 240px; height: 10px; background: #555; border-radius: 5px; overflow: hidden; }
+    #fill { width: 0%; height: 100%; background: #ddd; }
+    #error { display: none; position: absolute; left: 16px; right: 16px; bottom: 16px; padding: 12px; background: #a33; color: #fff; font-family: sans-serif; font-size: 14px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <canvas id="unity-canvas" tabindex="-1"></canvas>
+  <div id="loading"><div>Project A 불러오는 중…</div><div id="bar"><div id="fill"></div></div></div>
+  <div id="error"></div>
+  <script>
+    var canvas = document.querySelector("#unity-canvas");
+    function showError(msg) { var e = document.querySelector("#error"); e.textContent = msg; e.style.display = "block"; }
+    var config = {
+      dataUrl: "Build/824831fce4a36e13e531b3933682552d.data.unityweb",
+      frameworkUrl: "Build/7e6e0e0ce6f22b0e729d7a66ad006807.framework.js.unityweb",
+      codeUrl: "Build/3cc6cfb08cc16495c6eb08bd2f417ecc.wasm.unityweb",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "VerseB",
+      productName: "Project A",
+      productVersion: "0.1.0",
+      // 고해상도 모바일에서 렌더 부하를 줄이기 위해 DPR 상한 2
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),
+      showBanner: function (msg, type) { if (type === "error") showError(msg); else console.log(msg); }
+    };
+    var script = document.createElement("script");
+    script.src = "Build/b23dd96997961653e2825455633aac82.loader.js";
+    script.onload = function () {
+      createUnityInstance(canvas, config, function (progress) {
+        document.querySelector("#fill").style.width = (100 * progress) + "%";
+      }).then(function () {
+        document.querySelector("#loading").style.display = "none";
+      }).catch(function (message) { showError(message); });
+    };
+    document.body.appendChild(script);
+    // 모바일에서 두 손가락 확대/스크롤 방지
+    document.addEventListener("gesturestart", function (e) { e.preventDefault(); });
+  </script>
+</body>
+</html>
