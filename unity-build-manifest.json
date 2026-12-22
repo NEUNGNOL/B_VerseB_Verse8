@@ -2,19 +2,19 @@
   "note": "Custom template + Decompression Fallback (gzip .unityweb), kept compressed",
   "files": [
     {
-      "path": "Build/3cc6cfb08cc16495c6eb08bd2f417ecc.wasm.unityweb",
-      "bytes": 7459059,
-      "sha256": "6d33cbfec8855881123dd04eeedda2470ceefd96112c6fdde6cd59efc48eb8ee"
+      "path": "Build/159c3beb7fd42ffc899ab1bbd0202c1e.wasm.unityweb",
+      "bytes": 7476491,
+      "sha256": "a4181e56d28c479a68229d85d0ac631a064322293686fbff6a84db1685f696b4"
     },
     {
-      "path": "Build/7e6e0e0ce6f22b0e729d7a66ad006807.framework.js.unityweb",
-      "bytes": 83048,
-      "sha256": "c85d662edfba06f4f4062ddbf75ac62fff27e313b66061cb7ca392421b23dc53"
+      "path": "Build/40c21fbde5df49a162bbe39269851720.data.unityweb",
+      "bytes": 81203003,
+      "sha256": "981ac238799e0ffe4556f63ba4d3cb44381369e6de350ffd326713b41ec9dced"
     },
     {
-      "path": "Build/824831fce4a36e13e531b3933682552d.data.unityweb",
-      "bytes": 100489678,
-      "sha256": "672a55aab420f8a7f72f515213a6cac8eebb5ca8fb7df2a4663b9c269f81a312"
+      "path": "Build/7e57c06d82ea55ce7c224cbd272a0ae4.framework.js.unityweb",
+      "bytes": 83508,
+      "sha256": "305ba282367fcefa19a23be2472a2d62cd5d638ea579753d91ef912d31a0d70c"
     },
     {
       "path": "Build/b23dd96997961653e2825455633aac82.loader.js",
